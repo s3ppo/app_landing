@@ -5,11 +5,15 @@ include_in_header: false
 ---
 
 **Stand**  
-27.12.2026
+31.12.2026
 
 # Datenschutzerklärung für die App „Schani“
 
-## 1. Verantwortlicher
+## 1. Verantwortlicher und Auftragsverarbeiter
+
+Für die Daten, die bei der Durchführung eines Events anfallen (Abschnitt 3 b), ist der jeweilige Veranstalter verantwortlich. Wir verarbeiten sie in seinem Auftrag als Auftragsverarbeiter (Art. 28 DSGVO). Anfragen zu diesen Daten richten Sie an den Veranstalter.
+
+Für Konto, Profil, Push-Benachrichtigungen und technische Daten ist verantwortlich:
 
 Harald Wiesinger  
 Feldgasse 5b  
@@ -40,7 +44,7 @@ Diese Daten sind für Admins des jeweiligen Events sichtbar. Zweck: Betrieb des 
 
 ### c) Kamera und Fotos
 
-Die Kamera wird nur verwendet, um QR-Codes (z. B. Zugangscode zum Event) zu scannen oder ein Profilbild aufzunehmen. Auf Fotos greifen wir nur zu, wenn Sie selbst ein Profilbild auswählen. Es werden keine Bilder ohne Ihre Aktion übertragen.
+Die Kamera wird nur verwendet, um ein Profilbild aufzunehmen. Auf Fotos greifen wir nur zu, wenn Sie selbst ein Profilbild auswählen. Es werden keine Bilder ohne Ihre Aktion übertragen.
 
 ### d) Push-Benachrichtigungen
 
@@ -61,13 +65,13 @@ Die Daten werden auf Servern gespeichert, die von uns in Österreich/der EU betr
 
 ## 6. Speicherdauer
 
-Konto- und Profildaten speichern wir, solange Ihr Konto besteht. Event- und Bestelldaten speichern wir bis zur Löschung des Events durch den Admin, längstens 12 Monate, soweit nicht gesetzliche Aufbewahrungspflichten (z. B. nach der Bundesabgabenordnung) länger gelten.
+Konto- und Profildaten speichern wir, solange Ihr Konto besteht. Event- und Bestelldaten speichern wir, bis der Veranstalter ihre Löschung verlangt, soweit nicht gesetzliche Aufbewahrungspflichten (z. B. nach der Bundesabgabenordnung) länger gelten.
 
 ## 7. Ihre Rechte
 
 Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Wenden Sie sich dazu an die oben genannte E-Mail-Adresse.
 
-**Konto löschen:** Sie können Ihr Konto selbst in der App unter „Profil“ löschen.
+**Konto löschen:** Sie können Ihr Konto selbst in der App unter „Profil“ löschen. Dabei werden Konto, Profil, Profilbild und Push-Token gelöscht. Bestellungen bleiben für die Abrechnung des Events erhalten, jedoch ohne Bezug zu Ihrer Person („Gelöschtes Konto“). Sind Sie der einzige Admin eines Events mit weiteren Mitgliedern, geben Sie die Admin-Rolle vorher weiter. Ohne App können Sie die Löschung per E-Mail an die oben genannte Adresse verlangen.
 
 Sie haben außerdem das Recht, sich bei der Datenschutzbehörde zu beschweren: Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, [www.dsb.gv.at](https://www.dsb.gv.at).
 
