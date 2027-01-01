@@ -73,7 +73,7 @@ Konto- und Profildaten speichern wir, solange Ihr Konto besteht. Event- und Best
 
 Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Wenden Sie sich dazu an die oben genannte E-Mail-Adresse.
 
-**Konto löschen:** Sie können Ihr Konto selbst in der App unter „Profil“ löschen. Dabei werden Konto, Profil, Profilbild und Push-Token gelöscht. Bestellungen bleiben für die Abrechnung des Events erhalten, jedoch ohne Bezug zu Ihrer Person („Gelöschtes Konto“). Sind Sie der einzige Admin eines Events mit weiteren Mitgliedern, geben Sie die Admin-Rolle vorher weiter. Ohne App können Sie die Löschung per E-Mail an die oben genannte Adresse verlangen.
+**Konto löschen:** Sie können Ihr Konto selbst in der App unter „Profil“ löschen. Dabei werden Konto, Profil, Profilbild und Push-Token gelöscht. Bestellungen bleiben für die Abrechnung des Events erhalten, jedoch ohne Bezug zu Ihrer Person („Gelöschtes Konto“). Sind Sie das letzte Mitglied eines Events, wird nach Ihrer Bestätigung auch das Event samt allen Daten gelöscht. Sind Sie der einzige Admin eines Events mit weiteren Mitgliedern, geben Sie die Admin-Rolle vorher weiter. Ohne App können Sie die Löschung per E-Mail an die oben genannte Adresse verlangen.
 
 Sie haben außerdem das Recht, sich bei der Datenschutzbehörde zu beschweren: Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, [www.dsb.gv.at](https://www.dsb.gv.at).
 
