@@ -5,7 +5,7 @@ include_in_header: false
 ---
 
 **Stand**  
-31.12.2026
+01.01.2027
 
 # Datenschutzerklärung für die App „Schani“
 
@@ -61,7 +61,9 @@ Beim Zugriff auf den Server fallen technisch notwendige Daten an (z. B. IP-Adres
 
 ## 5. Hosting und Empfänger
 
-Die Daten werden auf Servern gespeichert, die von uns in Österreich/der EU betrieben sind. Empfänger sind: Admins des jeweiligen Events (Daten dieses Events), Google (Push-Dienst, siehe oben) sowie technische Dienstleister, soweit sie für Betrieb und Wartung erforderlich sind und vertraglich zur Vertraulichkeit verpflichtet wurden.
+Die Daten werden auf Servern gespeichert, die von uns in Österreich betrieben werden. Empfänger sind: Admins des jeweiligen Events (Daten dieses Events), Google (Push-Dienst, siehe oben) sowie technische Dienstleister, soweit sie für Betrieb und Wartung erforderlich sind und vertraglich zur Vertraulichkeit verpflichtet wurden.
+
+**Cloudflare:** Der gesamte Datenverkehr zwischen App und Server läuft über das Netzwerk von Cloudflare, Inc. (USA), das wir zum Schutz und zur Erreichbarkeit des Servers einsetzen. Cloudflare verarbeitet dabei in unserem Auftrag insbesondere die IP-Adresse und die übertragenen Inhalte; die verschlüsselte Verbindung wird dort entschlüsselt und neu verschlüsselt weitergeleitet. Dabei können Daten in die USA und andere Länder außerhalb der EU übermittelt werden. Grundlage sind das EU-U.S. Data Privacy Framework (Art. 45 DSGVO) und die Standardvertragsklauseln der Europäischen Kommission (Art. 46 DSGVO), die Teil des Data Processing Addendum von Cloudflare sind: [cloudflare.com/cloudflare-customer-dpa](https://www.cloudflare.com/cloudflare-customer-dpa/). Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und verfügbaren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).
 
 ## 6. Speicherdauer
 
@@ -77,7 +79,7 @@ Sie haben außerdem das Recht, sich bei der Datenschutzbehörde zu beschweren: �
 
 ## 8. Sicherheit
 
-Die Übertragung zwischen App und Server erfolgt verschlüsselt (HTTPS). Der Zugriff auf Event-Daten ist auf berechtigte Mitglieder des jeweiligen Events beschränkt.
+Die Übertragung zwischen App und Server erfolgt verschlüsselt (HTTPS, siehe auch Abschnitt 5 zu Cloudflare). Der Zugriff auf Event-Daten ist auf berechtigte Mitglieder des jeweiligen Events beschränkt.
 
 ## 9. Änderungen
 
